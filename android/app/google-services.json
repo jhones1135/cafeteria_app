@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "190919786577",
+    "project_id": "cafeteria-app-acd77",
+    "storage_bucket": "cafeteria-app-acd77.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:190919786577:android:5dd4a113c98d53d4c47870",
+        "android_client_info": {
+          "package_name": "com.example.cafeteria_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBDubvhSlNUgkG8vTmqz_Kz6WwsdmXCCz0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
